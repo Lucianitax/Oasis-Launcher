@@ -1,8 +1,6 @@
 # Oasis-Launcher
 Independent Minecraft Java Edition launcher.
 
-# Oasis Launcher
-
 **An independent Minecraft: Java Edition launcher.**
 
 Oasis Launcher is a third-party desktop application designed to provide a convenient way to manage and launch Minecraft: Java Edition.
